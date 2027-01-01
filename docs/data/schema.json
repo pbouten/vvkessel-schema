@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:14:55",
+  "generatedAt": "2027-01-01T16:18:44",
   "sourceFile": "VVK JO-8_9 2025-2027 Schema.ods",
   "team": "VV Kessel O9-1JM",
   "seasons": [
@@ -245,13 +245,14 @@
           "dateLabel": "3 January",
           "home": "Sportpark Molenhoek",
           "away": "Kerstzaalvoetbaltoernooi Heythuysen",
-          "gatherTime": "8:00",
-          "startTime": "09.00 – 12.00",
+          "gatherTime": "11:00",
+          "startTime": "12.00 – 15.30",
           "playerCount": "11",
           "availability": {
+            "Jesse": "R",
             "Roef": "R",
-            "Saar": "W",
-            "Seth": "R"
+            "Fe": "R",
+            "Saar": "W"
           }
         },
         {
