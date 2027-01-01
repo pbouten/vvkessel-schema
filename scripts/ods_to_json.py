@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""Converteer het VV Kessel schema (ODS) naar JSON voor de publieke GitHub Pages site.
+"""Converteer het VV Kessel O9-1JM schema (ODS) naar JSON voor de publieke GitHub Pages site.
+
+Verwachte structuur van het ODS-bestand (na herstructurering):
+  - Blad "Wedstrijden 2026-2027": rijschema met op rij 6 de koppen
+    (C1=datum, C2=thuis, C3=uit, C4=verzameltijd, C5=aanvang, C6=uitslag,
+    C7=aantal spelers, C8+=spelers) en wedstrijden vanaf rij 7.
+  - Blad "Trainingen 2026-2027": C0=datum, C1=weeknummer, C2=dag, C3+=begeleiders.
+  - Blad "Toernooien": C0=dag, C1=datum, C2=vereniging, C3=plaats,
+    C4=bijzonderheden, C5=inschrijfdatum, C6+=teams/begeleiders.
 
 Gebruik:
     python scripts/ods_to_json.py
@@ -26,6 +34,10 @@ NS = {
 }
 TABLE_NS = "{urn:oasis:names:tc:opendocument:xmlns:table:1.0}"
 
+SHEET_MATCHES = "Wedstrijden 2026-2027"
+SHEET_TRAININGS = "Trainingen 2026-2027"
+SHEET_TOURNAMENTS = "Toernooien"
+
 MONTHS_NL = {
     "january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6,
     "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12,
@@ -40,25 +52,21 @@ def cell_text(cell):
     return "".join(parts).strip()
 
 
-def row_cells(row):
-    """Geef een lijst van (kolom_index, waarde) voor alle gevulde cellen in een rij."""
-    result = []
+def cells_dict(row):
+    """Geef een dict {kolom_index: waarde} voor alle gevulde cellen in een rij."""
+    result = {}
     col = 0
     for cell in row.findall("table:table-cell", NS):
         repeat = int(cell.get(TABLE_NS + "number-columns-repeated", "1"))
         value = cell_text(cell)
         if value:
-            result.append((col, value))
+            result[col] = value
         col += repeat
     return result
 
 
-def cells_dict(row):
-    return dict(row_cells(row))
-
-
 def parse_match_date(raw, season_start_year):
-    """Parse datum zoals '24 January', '29 August' of '26/1/2026' naar ISO-formaat."""
+    """Parse datum zoals '24 August', '24/8/2026' of '23-May-26' naar ISO-formaat."""
     raw = raw.strip()
     # Formaat: 26/1/2026 of 19/1
     m = re.match(r"^(\d{1,2})/(\d{1,2})(?:/(\d{4}))?$", raw)
@@ -89,56 +97,39 @@ def parse_match_date(raw, season_start_year):
     return None
 
 
-def parse_match_table(table, season, team, date_col, home_col, away_col,
-                      gather_col, start_col, header_row_idx, first_data_row,
-                      result_col=None, players_col=None, with_availability=False):
-    """Parse een rijschema-tabel naar een lijst van wedstrijden."""
+def parse_match_table(table, season, with_availability=False):
+    """Parse het wedstrijdenblad naar een lijst van wedstrijden."""
     rows = table.findall("table:table-row", NS)
-    if len(rows) <= header_row_idx:
-        return [], []
-
-    header = cells_dict(rows[header_row_idx])
-    # Spelerskolommen: alles rechts van de vaste kolommen met een naam in de header
-    fixed_cols = {date_col, home_col, away_col, gather_col, start_col}
-    if result_col is not None:
-        fixed_cols.add(result_col)
-    if players_col is not None:
-        fixed_cols.add(players_col)
+    header = cells_dict(rows[6])
+    # Vaste kolommen: 1=datum, 2=thuis, 3=uit, 4=verzamelen, 5=aanvang,
+    # 6=uitslag, 7=aantal spelers. Speler kolommen: 8 t/m 18.
     player_cols = {c: v for c, v in header.items()
-                   if c not in fixed_cols and c > start_col and v
-                   and not v.isdigit() and v not in ("Leeftijd", "Voetbal gogme")}
+                   if 8 <= c <= 18 and v and not v.isdigit()}
 
     matches = []
-    for row in rows[first_data_row:]:
+    for row in rows[7:]:
         cells = cells_dict(row)
-        raw_date = cells.get(date_col, "")
-        if not raw_date:
+        raw_date = cells.get(1, "")
+        home = cells.get(2, "")
+        away = cells.get(3, "")
+        if not raw_date or (not home and not away):
             continue
-        home = cells.get(home_col, "")
-        away = cells.get(away_col, "")
-        if not home and not away:
-            continue  # alleen een datum, geen wedstrijd
 
-        date_iso = parse_match_date(raw_date, season)
         match = {
-            "date": date_iso or raw_date,
+            "date": parse_match_date(raw_date, season) or raw_date,
             "dateLabel": raw_date,
             "home": home,
             "away": away,
-            "gatherTime": cells.get(gather_col, ""),
-            "startTime": cells.get(start_col, ""),
+            "gatherTime": cells.get(4, ""),
+            "startTime": cells.get(5, ""),
         }
-        if result_col is not None and cells.get(result_col):
-            match["result"] = cells[result_col]
-        if players_col is not None and cells.get(players_col):
-            match["playerCount"] = cells[players_col]
+        if cells.get(6):
+            match["result"] = cells[6]
+        if cells.get(7):
+            match["playerCount"] = cells[7]
 
         if with_availability and player_cols:
-            avail = {}
-            for col, name in player_cols.items():
-                status = cells.get(col, "")
-                if status:
-                    avail[name] = status
+            avail = {name: cells[c] for c, name in player_cols.items() if cells.get(c)}
             if avail:
                 match["availability"] = avail
 
@@ -147,29 +138,30 @@ def parse_match_table(table, season, team, date_col, home_col, away_col,
 
 
 def parse_training_table(table, season, with_availability=False):
-    """Parse een training-tabel (Training / Train 26-27)."""
+    """Parse het trainingsblad: C0=datum, C1=weeknummer, C2=dag, C3+=begeleiders.
+
+    Er zijn twee begeleidersgroepen (bijv. C3-C7 en C9-C13) met dezelfde namen.
+    """
     rows = table.findall("table:table-row", NS)
     if not rows:
         return []
     header = cells_dict(rows[0])
-    # Kolommen: 0=datum, 1=tijd, 2=week, 3=dag, 4+=begeleiders
-    coach_cols = {c: v for c, v in header.items() if c >= 4 and v}
+    coach_cols = {c: v for c, v in header.items() if c >= 3 and v}
 
     trainings = []
     for row in rows[1:]:
         cells = cells_dict(row)
         raw_date = cells.get(0, "")
-        if not raw_date or "Aantal" in raw_date:
-            continue
-        date_iso = parse_match_date(raw_date, season)
+        if not raw_date:
+            continue  # o.a. de samenvattingsrij "Aantal trainingen"
         entry = {
-            "date": date_iso or raw_date,
+            "date": parse_match_date(raw_date, season) or raw_date,
             "dateLabel": raw_date,
-            "time": cells.get(1, ""),
-            "day": cells.get(3, ""),
+            "day": cells.get(2, ""),
+            "week": cells.get(1, ""),
         }
         if with_availability and coach_cols:
-            absent = [name for c, name in coach_cols.items() if cells.get(c) == "x"]
+            absent = sorted({name for c, name in coach_cols.items() if cells.get(c) == "x"})
             if absent:
                 entry["absentCoaches"] = absent
         trainings.append(entry)
@@ -177,7 +169,7 @@ def parse_training_table(table, season, with_availability=False):
 
 
 def parse_tournament_table(table):
-    """Parse de toernooi-tabel."""
+    """Parse het toernooibladen."""
     rows = table.findall("table:table-row", NS)
     if not rows:
         return []
@@ -205,11 +197,13 @@ def find_table(tables, name):
     for t in tables:
         if t.get(TABLE_NS + "name") == name:
             return t
-    return None
+    available = [t.get(TABLE_NS + "name") for t in tables]
+    sys.exit(f"Blad '{name}' niet gevonden in het ODS-bestand. "
+             f"Aanwezige bladen: {available}")
 
 
 def main():
-    parser = argparse.ArgumentParser(description="ODS -> JSON converter voor VV Kessel schema")
+    parser = argparse.ArgumentParser(description="ODS -> JSON converter voor VV Kessel O9-1JM")
     parser.add_argument("--ods", default="VVK JO-8_9 2025-2027 Schema.ods")
     parser.add_argument("--out", default="docs/data/schema.json")
     parser.add_argument("--with-availability", action="store_true",
@@ -224,73 +218,36 @@ def main():
         root = ET.fromstring(z.read("content.xml"))
     tables = root.findall(".//table:table", NS)
 
+    season = 2026
+    matches, players = parse_match_table(
+        find_table(tables, SHEET_MATCHES), season, args.with_availability)
+
     data = {
         "generatedAt": datetime.now().isoformat(timespec="seconds"),
         "sourceFile": ods_path.name,
         "team": "VV Kessel O9-1JM",
-        "seasons": [],
-        "trainings": [],
-        "tournaments": [],
-    }
-
-    # Seizoen 2025-2026: Rijschema_26 (JO8-1JM)
-    t = find_table(tables, "Rijschema_26")
-    if t is not None:
-        matches, players = parse_match_table(
-            t, season=2025, team="JO8-1JM",
-            date_col=0, home_col=1, away_col=2, gather_col=3, start_col=4,
-            header_row_idx=5, first_data_row=6,
-            with_availability=args.with_availability)
-        data["seasons"].append({
-            "label": "2025-2026", "team": "VV Kessel JO8-1JM",
-            "players": list(players.values()) if args.with_availability else [],
-            "matches": matches,
-        })
-
-    # Seizoen 2026-2027: Rijschema_26-27 (O9-1JM)
-    t = find_table(tables, "Rijschema_26-27")
-    if t is not None:
-        matches, players = parse_match_table(
-            t, season=2026, team="O9-1JM",
-            date_col=1, home_col=2, away_col=3, gather_col=4, start_col=5,
-            result_col=6, players_col=7,
-            header_row_idx=6, first_data_row=7,
-            with_availability=args.with_availability)
-        data["seasons"].append({
-            "label": "2026-2027", "team": "VV Kessel O9-1JM",
-            "players": list(players.values()) if args.with_availability else [],
-            "matches": matches,
-        })
-
-    # Trainingen
-    t = find_table(tables, "Training")
-    if t is not None:
-        data["trainings"].append({
-            "label": "2025-2026",
-            "sessions": parse_training_table(t, 2025, args.with_availability),
-        })
-    t = find_table(tables, "Train 26-27")
-    if t is not None:
-        data["trainings"].append({
+        "seasons": [{
             "label": "2026-2027",
-            "sessions": parse_training_table(t, 2026, args.with_availability),
-        })
-
-    # Toernooien
-    t = find_table(tables, "toernooi ")
-    if t is None:
-        t = find_table(tables, "toernooi")
-    if t is not None:
-        data["tournaments"] = parse_tournament_table(t)
+            "team": "VV Kessel O9-1JM",
+            "players": list(players.values()) if args.with_availability else [],
+            "matches": matches,
+        }],
+        "trainings": [{
+            "label": "2026-2027",
+            "sessions": parse_training_table(
+                find_table(tables, SHEET_TRAININGS), season, args.with_availability),
+        }],
+        "tournaments": parse_tournament_table(find_table(tables, SHEET_TOURNAMENTS)),
+    }
 
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    total_matches = sum(len(s["matches"]) for s in data["seasons"])
     print(f"OK: {out_path}")
-    print(f"  Seizoenen: {len(data['seasons'])}, wedstrijden: {total_matches}")
-    print(f"  Trainingblokken: {len(data['trainings'])}, toernooien: {len(data['tournaments'])}")
+    print(f"  Wedstrijden: {len(matches)}")
+    print(f"  Trainingen: {len(data['trainings'][0]['sessions'])}")
+    print(f"  Toernooien: {len(data['tournaments'])}")
     if not args.with_availability:
         print("  Spelerstatussen: NIET meegenomen (gebruik --with-availability om wel te exporteren)")
 

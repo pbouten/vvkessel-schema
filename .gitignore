@@ -12,3 +12,6 @@ backend/static/uploads/*
 # Besturingssysteem
 Thumbs.db
 .DS_Store
+
+# Lokale backup van het oorspronkelijke ODS-bestand
+backup/

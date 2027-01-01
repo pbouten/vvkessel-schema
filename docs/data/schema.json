@@ -1,135 +1,8 @@
 {
-  "generatedAt": "2027-01-01T15:00:32",
+  "generatedAt": "2027-01-01T15:32:43",
   "sourceFile": "VVK JO-8_9 2025-2027 Schema.ods",
   "team": "VV Kessel O9-1JM",
   "seasons": [
-    {
-      "label": "2025-2026",
-      "team": "VV Kessel JO8-1JM",
-      "players": [],
-      "matches": [
-        {
-          "date": "2026-01-24",
-          "dateLabel": "24 January",
-          "home": "Blerick JO8-3",
-          "away": "VV Kessel JO8-1JM",
-          "gatherTime": "7:45",
-          "startTime": "8:45"
-        },
-        {
-          "date": "2026-01-31",
-          "dateLabel": "31 January",
-          "home": "VV Kessel JO8-1JM",
-          "away": "Venlosche Boys JO8-6",
-          "gatherTime": "10:30",
-          "startTime": "11:00"
-        },
-        {
-          "date": "2026-02-07",
-          "dateLabel": "7 February",
-          "home": "Wittenhorst, J08-4JM",
-          "away": "VV Kessel JO8-1JM",
-          "gatherTime": "7:45",
-          "startTime": "8:45"
-        },
-        {
-          "date": "2026-02-28",
-          "dateLabel": "28 February",
-          "home": "VV Kessel JO8-1JM",
-          "away": "DES Swalmen JO8-1",
-          "gatherTime": "10:30",
-          "startTime": "11:00"
-        },
-        {
-          "date": "2026-03-07",
-          "dateLabel": "7 March",
-          "home": "VV Kessel JO8-1JM",
-          "away": "Wittenhorst, JO8-2JM",
-          "gatherTime": "10:30",
-          "startTime": "11:00"
-        },
-        {
-          "date": "2026-03-14",
-          "dateLabel": "14 March",
-          "home": "TSC Irene JO8-3",
-          "away": "VV Kessel JO8-1JM",
-          "gatherTime": "8:00",
-          "startTime": "9:00"
-        },
-        {
-          "date": "2026-03-21",
-          "dateLabel": "21 March",
-          "home": "VV Kessel JO8-1JM",
-          "away": "Sparta'18 JO8-2",
-          "gatherTime": "10:30",
-          "startTime": "11:00"
-        },
-        {
-          "date": "2026-03-28",
-          "dateLabel": "28 March",
-          "home": "FCV-Venlo JO8-3",
-          "away": "VV Kessel JO8-1JM",
-          "gatherTime": "8:00",
-          "startTime": "9:00"
-        },
-        {
-          "date": "2026-04-04",
-          "dateLabel": "4 April",
-          "home": "VV Kessel JO8-1JM",
-          "away": "Bieslo MO8-1",
-          "gatherTime": "10:30",
-          "startTime": "11:00"
-        },
-        {
-          "date": "2026-04-11",
-          "dateLabel": "11 April",
-          "home": "VV Kessel JO8-1JM",
-          "away": "BEVO JO8-1",
-          "gatherTime": "10:45",
-          "startTime": "11:15"
-        },
-        {
-          "date": "2026-04-18",
-          "dateLabel": "18 April",
-          "home": "TSC Irene JO8-5",
-          "away": "VV Kessel JO8-1JM",
-          "gatherTime": "8:00",
-          "startTime": "9:00"
-        },
-        {
-          "date": "2026-05-09",
-          "dateLabel": "9 May",
-          "home": "VV Kessel JO8-1JM",
-          "away": "PEC'20 JO8-2JM",
-          "gatherTime": "10:45",
-          "startTime": "11:15"
-        },
-        {
-          "date": "2026-05-30",
-          "dateLabel": "30 May",
-          "home": "VV Kessel JO8-1JM",
-          "away": "MVC'19 JO8-1",
-          "gatherTime": "10:45",
-          "startTime": "11:15"
-        },
-        {
-          "date": "2026-06-06",
-          "dateLabel": "6 June",
-          "home": "Venlosche Boys JO8-6",
-          "away": "VV Kessel JO8-1JM",
-          "gatherTime": "7:30",
-          "startTime": "8:30"
-        },
-        {
-          "date": "14-6-2026 (Zondag!)",
-          "dateLabel": "14-6-2026 (Zondag!)",
-          "home": "Maasbree - Toernooi",
-          "away": "",
-          "gatherTime": "8:30",
-          "startTime": "9.30 tot 12.30"
-        }
-      ]
-    },
     {
       "label": "2026-2027",
       "team": "VV Kessel O9-1JM",
@@ -298,1296 +171,523 @@
   ],
   "trainings": [
     {
-      "label": "2025-2026",
-      "sessions": [
-        {
-          "date": "2026-01-19",
-          "dateLabel": "19/1",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-01-21",
-          "dateLabel": "21/1",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-01-26",
-          "dateLabel": "26/1/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-01-28",
-          "dateLabel": "28/1/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-02-02",
-          "dateLabel": "2/2/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-02-04",
-          "dateLabel": "4/2/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-02-09",
-          "dateLabel": "9/2/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-02-11",
-          "dateLabel": "11/2/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-02-16",
-          "dateLabel": "16/2/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-02-18",
-          "dateLabel": "18/2/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-02-23",
-          "dateLabel": "23/2/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-02-25",
-          "dateLabel": "25/2/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-03-02",
-          "dateLabel": "2/3/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-03-04",
-          "dateLabel": "4/3/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-03-09",
-          "dateLabel": "9/3/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-03-11",
-          "dateLabel": "11/3/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-03-16",
-          "dateLabel": "16/3/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-03-18",
-          "dateLabel": "18/3/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-03-23",
-          "dateLabel": "23/3/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-03-25",
-          "dateLabel": "25/3/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-03-30",
-          "dateLabel": "30/3/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-04-01",
-          "dateLabel": "1/4/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-04-06",
-          "dateLabel": "6/4/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-04-08",
-          "dateLabel": "8/4/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-04-13",
-          "dateLabel": "13/4/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-04-15",
-          "dateLabel": "15/4/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-04-20",
-          "dateLabel": "20/4/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-04-22",
-          "dateLabel": "22/4/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-04-27",
-          "dateLabel": "27/4/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-04-29",
-          "dateLabel": "29/4/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-05-04",
-          "dateLabel": "4/5/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-05-06",
-          "dateLabel": "6/5/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-05-11",
-          "dateLabel": "11/5/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-05-13",
-          "dateLabel": "13/5/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-05-18",
-          "dateLabel": "18/5/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-05-20",
-          "dateLabel": "20/5/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-05-25",
-          "dateLabel": "25/5/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-05-27",
-          "dateLabel": "27/5/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-06-01",
-          "dateLabel": "1/6/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-06-03",
-          "dateLabel": "3/6/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-06-08",
-          "dateLabel": "8/6/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-06-10",
-          "dateLabel": "10/6/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-06-15",
-          "dateLabel": "15/6/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-06-17",
-          "dateLabel": "17/6/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-06-22",
-          "dateLabel": "22/6/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-06-24",
-          "dateLabel": "24/6/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-06-29",
-          "dateLabel": "29/6/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-07-01",
-          "dateLabel": "1/7/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-07-06",
-          "dateLabel": "6/7/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-07-08",
-          "dateLabel": "8/7/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-07-13",
-          "dateLabel": "13/7/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-07-15",
-          "dateLabel": "15/7/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-07-20",
-          "dateLabel": "20/7/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-07-22",
-          "dateLabel": "22/7/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-07-27",
-          "dateLabel": "27/7/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-07-29",
-          "dateLabel": "29/7/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-08-03",
-          "dateLabel": "3/8/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-08-05",
-          "dateLabel": "5/8/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-08-10",
-          "dateLabel": "10/8/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-08-12",
-          "dateLabel": "12/8/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-08-17",
-          "dateLabel": "17/8/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-08-19",
-          "dateLabel": "19/8/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-08-24",
-          "dateLabel": "24/8/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-08-26",
-          "dateLabel": "26/8/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-08-31",
-          "dateLabel": "31/8/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-09-02",
-          "dateLabel": "2/9/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-09-07",
-          "dateLabel": "7/9/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-09-09",
-          "dateLabel": "9/9/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-09-14",
-          "dateLabel": "14/9/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-09-16",
-          "dateLabel": "16/9/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-09-21",
-          "dateLabel": "21/9/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-09-23",
-          "dateLabel": "23/9/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-09-28",
-          "dateLabel": "28/9/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-09-30",
-          "dateLabel": "30/9/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-10-05",
-          "dateLabel": "5/10/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-10-07",
-          "dateLabel": "7/10/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-10-12",
-          "dateLabel": "12/10/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-10-14",
-          "dateLabel": "14/10/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-10-19",
-          "dateLabel": "19/10/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-10-21",
-          "dateLabel": "21/10/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-10-26",
-          "dateLabel": "26/10/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-10-28",
-          "dateLabel": "28/10/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-11-02",
-          "dateLabel": "2/11/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-11-04",
-          "dateLabel": "4/11/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-11-09",
-          "dateLabel": "9/11/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-11-11",
-          "dateLabel": "11/11/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-11-16",
-          "dateLabel": "16/11/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-11-18",
-          "dateLabel": "18/11/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-11-23",
-          "dateLabel": "23/11/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-11-25",
-          "dateLabel": "25/11/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-11-30",
-          "dateLabel": "30/11/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-12-02",
-          "dateLabel": "2/12/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-12-07",
-          "dateLabel": "7/12/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-12-09",
-          "dateLabel": "9/12/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-12-14",
-          "dateLabel": "14/12/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-12-16",
-          "dateLabel": "16/12/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-12-21",
-          "dateLabel": "21/12/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-12-23",
-          "dateLabel": "23/12/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2026-12-28",
-          "dateLabel": "28/12/2026",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2026-12-30",
-          "dateLabel": "30/12/2026",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-01-04",
-          "dateLabel": "4/1/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-01-06",
-          "dateLabel": "6/1/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-01-11",
-          "dateLabel": "11/1/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-01-13",
-          "dateLabel": "13/1/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-01-18",
-          "dateLabel": "18/1/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-01-20",
-          "dateLabel": "20/1/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-01-25",
-          "dateLabel": "25/1/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-01-27",
-          "dateLabel": "27/1/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-02-01",
-          "dateLabel": "1/2/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-02-03",
-          "dateLabel": "3/2/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-02-08",
-          "dateLabel": "8/2/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-02-10",
-          "dateLabel": "10/2/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-02-15",
-          "dateLabel": "15/2/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-02-17",
-          "dateLabel": "17/2/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-02-22",
-          "dateLabel": "22/2/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-02-24",
-          "dateLabel": "24/2/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-03-01",
-          "dateLabel": "1/3/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-03-03",
-          "dateLabel": "3/3/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-03-08",
-          "dateLabel": "8/3/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-03-10",
-          "dateLabel": "10/3/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-03-15",
-          "dateLabel": "15/3/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-03-17",
-          "dateLabel": "17/3/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-03-22",
-          "dateLabel": "22/3/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-03-24",
-          "dateLabel": "24/3/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-03-29",
-          "dateLabel": "29/3/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-03-31",
-          "dateLabel": "31/3/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        },
-        {
-          "date": "2027-04-05",
-          "dateLabel": "5/4/2027",
-          "time": "18:30",
-          "day": "maandag"
-        },
-        {
-          "date": "2027-04-07",
-          "dateLabel": "7/4/2027",
-          "time": "18:30",
-          "day": "woensdag"
-        }
-      ]
-    },
-    {
       "label": "2026-2027",
       "sessions": [
         {
           "date": "2026-08-24",
           "dateLabel": "24/8/2026",
-          "time": "35",
-          "day": "x"
+          "day": "maandag",
+          "week": "35"
         },
         {
           "date": "2026-08-26",
           "dateLabel": "26/8/2026",
-          "time": "35",
-          "day": ""
+          "day": "woensdag",
+          "week": "35"
         },
         {
           "date": "2026-08-31",
           "dateLabel": "31/8/2026",
-          "time": "36",
-          "day": ""
+          "day": "maandag",
+          "week": "36"
         },
         {
           "date": "2026-09-02",
           "dateLabel": "2/9/2026",
-          "time": "36",
-          "day": ""
+          "day": "woensdag",
+          "week": "36"
         },
         {
           "date": "2026-09-07",
           "dateLabel": "7/9/2026",
-          "time": "37",
-          "day": "x"
+          "day": "maandag",
+          "week": "37"
         },
         {
           "date": "2026-09-09",
           "dateLabel": "9/9/2026",
-          "time": "37",
-          "day": ""
+          "day": "woensdag",
+          "week": "37"
         },
         {
           "date": "2026-09-14",
           "dateLabel": "14/9/2026",
-          "time": "38",
-          "day": ""
+          "day": "maandag",
+          "week": "38"
         },
         {
           "date": "2026-09-16",
           "dateLabel": "16/9/2026",
-          "time": "38",
-          "day": ""
+          "day": "woensdag",
+          "week": "38"
         },
         {
           "date": "2026-09-21",
           "dateLabel": "21/9/2026",
-          "time": "39",
-          "day": "x"
+          "day": "maandag",
+          "week": "39"
         },
         {
           "date": "2026-09-23",
           "dateLabel": "23/9/2026",
-          "time": "39",
-          "day": ""
+          "day": "woensdag",
+          "week": "39"
         },
         {
           "date": "2026-09-28",
           "dateLabel": "28/9/2026",
-          "time": "40",
-          "day": ""
+          "day": "maandag",
+          "week": "40"
         },
         {
           "date": "2026-09-30",
           "dateLabel": "30/9/2026",
-          "time": "40",
-          "day": ""
+          "day": "woensdag",
+          "week": "40"
         },
         {
           "date": "2026-10-05",
           "dateLabel": "5/10/2026",
-          "time": "41",
-          "day": "x"
+          "day": "maandag",
+          "week": "41"
         },
         {
           "date": "2026-10-07",
           "dateLabel": "7/10/2026",
-          "time": "41",
-          "day": ""
+          "day": "woensdag",
+          "week": "41"
         },
         {
           "date": "2026-10-12",
           "dateLabel": "12/10/2026",
-          "time": "42",
-          "day": ""
+          "day": "maandag",
+          "week": "42"
         },
         {
           "date": "2026-10-14",
           "dateLabel": "14/10/2026",
-          "time": "42",
-          "day": ""
+          "day": "woensdag",
+          "week": "42"
         },
         {
           "date": "2026-10-19",
           "dateLabel": "19/10/2026",
-          "time": "43",
-          "day": "x"
+          "day": "maandag",
+          "week": "43"
         },
         {
           "date": "2026-10-21",
           "dateLabel": "21/10/2026",
-          "time": "43",
-          "day": ""
+          "day": "woensdag",
+          "week": "43"
         },
         {
           "date": "2026-10-26",
           "dateLabel": "26/10/2026",
-          "time": "44",
-          "day": ""
+          "day": "maandag",
+          "week": "44"
         },
         {
           "date": "2026-10-28",
           "dateLabel": "28/10/2026",
-          "time": "44",
-          "day": ""
+          "day": "woensdag",
+          "week": "44"
         },
         {
           "date": "2026-11-02",
           "dateLabel": "2/11/2026",
-          "time": "45",
-          "day": "x"
+          "day": "maandag",
+          "week": "45"
         },
         {
           "date": "2026-11-04",
           "dateLabel": "4/11/2026",
-          "time": "45",
-          "day": ""
+          "day": "woensdag",
+          "week": "45"
         },
         {
           "date": "2026-11-09",
           "dateLabel": "9/11/2026",
-          "time": "46",
-          "day": ""
+          "day": "maandag",
+          "week": "46"
         },
         {
           "date": "2026-11-11",
           "dateLabel": "11/11/2026",
-          "time": "46",
-          "day": ""
+          "day": "woensdag",
+          "week": "46"
         },
         {
           "date": "2026-11-16",
           "dateLabel": "16/11/2026",
-          "time": "47",
-          "day": "x"
+          "day": "maandag",
+          "week": "47"
         },
         {
           "date": "2026-11-18",
           "dateLabel": "18/11/2026",
-          "time": "47",
-          "day": ""
+          "day": "woensdag",
+          "week": "47"
         },
         {
           "date": "2026-11-23",
           "dateLabel": "23/11/2026",
-          "time": "48",
-          "day": ""
+          "day": "maandag",
+          "week": "48"
         },
         {
           "date": "2026-11-25",
           "dateLabel": "25/11/2026",
-          "time": "48",
-          "day": ""
+          "day": "woensdag",
+          "week": "48"
         },
         {
           "date": "2026-11-30",
           "dateLabel": "30/11/2026",
-          "time": "49",
-          "day": "x"
+          "day": "maandag",
+          "week": "49"
         },
         {
           "date": "2026-12-02",
           "dateLabel": "2/12/2026",
-          "time": "49",
-          "day": ""
+          "day": "woensdag",
+          "week": "49"
         },
         {
           "date": "2026-12-07",
           "dateLabel": "7/12/2026",
-          "time": "50",
-          "day": ""
+          "day": "maandag",
+          "week": "50"
         },
         {
           "date": "2026-12-09",
           "dateLabel": "9/12/2026",
-          "time": "50",
-          "day": ""
+          "day": "woensdag",
+          "week": "50"
         },
         {
           "date": "2026-12-14",
           "dateLabel": "14/12/2026",
-          "time": "51",
-          "day": "x"
+          "day": "maandag",
+          "week": "51"
         },
         {
           "date": "2026-12-16",
           "dateLabel": "16/12/2026",
-          "time": "51",
-          "day": ""
+          "day": "woensdag",
+          "week": "51"
         },
         {
           "date": "2026-12-21",
           "dateLabel": "21/12/2026",
-          "time": "52",
-          "day": ""
+          "day": "maandag",
+          "week": "52"
         },
         {
           "date": "2026-12-23",
           "dateLabel": "23/12/2026",
-          "time": "52",
-          "day": ""
+          "day": "woensdag",
+          "week": "52"
         },
         {
           "date": "2026-12-28",
           "dateLabel": "28/12/2026",
-          "time": "1",
-          "day": "x"
+          "day": "maandag",
+          "week": "1"
         },
         {
           "date": "2026-12-30",
           "dateLabel": "30/12/2026",
-          "time": "1",
-          "day": ""
+          "day": "woensdag",
+          "week": "1"
         },
         {
           "date": "2027-01-04",
           "dateLabel": "4/1/2027",
-          "time": "2",
-          "day": ""
+          "day": "maandag",
+          "week": "2"
         },
         {
           "date": "2027-01-06",
           "dateLabel": "6/1/2027",
-          "time": "2",
-          "day": ""
+          "day": "woensdag",
+          "week": "2"
         },
         {
           "date": "2027-01-11",
           "dateLabel": "11/1/2027",
-          "time": "3",
-          "day": "x"
+          "day": "maandag",
+          "week": "3"
         },
         {
           "date": "2027-01-13",
           "dateLabel": "13/1/2027",
-          "time": "3",
-          "day": ""
+          "day": "woensdag",
+          "week": "3"
         },
         {
           "date": "2027-01-18",
           "dateLabel": "18/1/2027",
-          "time": "4",
-          "day": ""
+          "day": "maandag",
+          "week": "4"
         },
         {
           "date": "2027-01-20",
           "dateLabel": "20/1/2027",
-          "time": "4",
-          "day": ""
+          "day": "woensdag",
+          "week": "4"
         },
         {
           "date": "2027-01-25",
           "dateLabel": "25/1/2027",
-          "time": "5",
-          "day": "x"
+          "day": "maandag",
+          "week": "5"
         },
         {
           "date": "2027-01-27",
           "dateLabel": "27/1/2027",
-          "time": "5",
-          "day": ""
+          "day": "woensdag",
+          "week": "5"
         },
         {
           "date": "2027-02-01",
           "dateLabel": "1/2/2027",
-          "time": "6",
-          "day": ""
+          "day": "maandag",
+          "week": "6"
         },
         {
           "date": "2027-02-03",
           "dateLabel": "3/2/2027",
-          "time": "6",
-          "day": ""
+          "day": "woensdag",
+          "week": "6"
         },
         {
           "date": "2027-02-08",
           "dateLabel": "8/2/2027",
-          "time": "7",
-          "day": "x"
+          "day": "maandag",
+          "week": "7"
         },
         {
           "date": "2027-02-10",
           "dateLabel": "10/2/2027",
-          "time": "7",
-          "day": ""
+          "day": "woensdag",
+          "week": "7"
         },
         {
           "date": "2027-02-15",
           "dateLabel": "15/2/2027",
-          "time": "8",
-          "day": ""
+          "day": "maandag",
+          "week": "8"
         },
         {
           "date": "2027-02-17",
           "dateLabel": "17/2/2027",
-          "time": "8",
-          "day": ""
+          "day": "woensdag",
+          "week": "8"
         },
         {
           "date": "2027-02-22",
           "dateLabel": "22/2/2027",
-          "time": "9",
-          "day": "x"
+          "day": "maandag",
+          "week": "9"
         },
         {
           "date": "2027-02-24",
           "dateLabel": "24/2/2027",
-          "time": "9",
-          "day": ""
+          "day": "woensdag",
+          "week": "9"
         },
         {
           "date": "2027-03-01",
           "dateLabel": "1/3/2027",
-          "time": "10",
-          "day": ""
+          "day": "maandag",
+          "week": "10"
         },
         {
           "date": "2027-03-03",
           "dateLabel": "3/3/2027",
-          "time": "10",
-          "day": ""
+          "day": "woensdag",
+          "week": "10"
         },
         {
           "date": "2027-03-08",
           "dateLabel": "8/3/2027",
-          "time": "11",
-          "day": "x"
+          "day": "maandag",
+          "week": "11"
         },
         {
           "date": "2027-03-10",
           "dateLabel": "10/3/2027",
-          "time": "11",
-          "day": ""
+          "day": "woensdag",
+          "week": "11"
         },
         {
           "date": "2027-03-15",
           "dateLabel": "15/3/2027",
-          "time": "12",
-          "day": ""
+          "day": "maandag",
+          "week": "12"
         },
         {
           "date": "2027-03-17",
           "dateLabel": "17/3/2027",
-          "time": "12",
-          "day": ""
+          "day": "woensdag",
+          "week": "12"
         },
         {
           "date": "2027-03-22",
           "dateLabel": "22/3/2027",
-          "time": "13",
-          "day": "x"
+          "day": "maandag",
+          "week": "13"
         },
         {
           "date": "2027-03-24",
           "dateLabel": "24/3/2027",
-          "time": "13",
-          "day": ""
+          "day": "woensdag",
+          "week": "13"
         },
         {
           "date": "2027-03-29",
           "dateLabel": "29/3/2027",
-          "time": "14",
-          "day": ""
+          "day": "maandag",
+          "week": "14"
         },
         {
           "date": "2027-03-31",
           "dateLabel": "31/3/2027",
-          "time": "14",
-          "day": ""
+          "day": "woensdag",
+          "week": "14"
         },
         {
           "date": "2027-04-05",
           "dateLabel": "5/4/2027",
-          "time": "15",
-          "day": "x"
+          "day": "maandag",
+          "week": "15"
         },
         {
           "date": "2027-04-07",
           "dateLabel": "7/4/2027",
-          "time": "15",
-          "day": ""
+          "day": "woensdag",
+          "week": "15"
         },
         {
           "date": "2027-04-12",
           "dateLabel": "12/4/2027",
-          "time": "16",
-          "day": ""
+          "day": "maandag",
+          "week": "16"
         },
         {
           "date": "2027-04-14",
           "dateLabel": "14/4/2027",
-          "time": "16",
-          "day": ""
+          "day": "woensdag",
+          "week": "16"
         },
         {
           "date": "2027-04-19",
           "dateLabel": "19/4/2027",
-          "time": "17",
-          "day": ""
+          "day": "maandag",
+          "week": "17"
         },
         {
           "date": "2027-04-21",
           "dateLabel": "21/4/2027",
-          "time": "17",
-          "day": ""
+          "day": "woensdag",
+          "week": "17"
         },
         {
           "date": "2027-04-26",
           "dateLabel": "26/4/2027",
-          "time": "18",
-          "day": ""
+          "day": "maandag",
+          "week": "18"
         },
         {
           "date": "2027-04-28",
           "dateLabel": "28/4/2027",
-          "time": "18",
-          "day": ""
+          "day": "woensdag",
+          "week": "18"
         },
         {
           "date": "2027-05-03",
           "dateLabel": "3/5/2027",
-          "time": "19",
-          "day": ""
+          "day": "maandag",
+          "week": "19"
         },
         {
           "date": "2027-05-05",
           "dateLabel": "5/5/2027",
-          "time": "19",
-          "day": ""
+          "day": "woensdag",
+          "week": "19"
         },
         {
           "date": "2027-05-10",
           "dateLabel": "10/5/2027",
-          "time": "20",
-          "day": ""
+          "day": "maandag",
+          "week": "20"
         },
         {
           "date": "2027-05-12",
           "dateLabel": "12/5/2027",
-          "time": "20",
-          "day": ""
+          "day": "woensdag",
+          "week": "20"
         },
         {
           "date": "2027-05-17",
           "dateLabel": "17/5/2027",
-          "time": "21",
-          "day": ""
+          "day": "maandag",
+          "week": "21"
         },
         {
           "date": "2027-05-19",
           "dateLabel": "19/5/2027",
-          "time": "21",
-          "day": ""
+          "day": "woensdag",
+          "week": "21"
         },
         {
           "date": "2027-05-24",
           "dateLabel": "24/5/2027",
-          "time": "22",
-          "day": ""
+          "day": "maandag",
+          "week": "22"
         },
         {
           "date": "2027-05-26",
           "dateLabel": "26/5/2027",
-          "time": "22",
-          "day": ""
+          "day": "woensdag",
+          "week": "22"
         },
         {
           "date": "2027-05-31",
           "dateLabel": "31/5/2027",
-          "time": "23",
-          "day": ""
+          "day": "maandag",
+          "week": "23"
         },
         {
           "date": "2027-06-02",
           "dateLabel": "2/6/2027",
-          "time": "23",
-          "day": ""
+          "day": "woensdag",
+          "week": "23"
         },
         {
           "date": "2027-06-07",
           "dateLabel": "7/6/2027",
-          "time": "24",
-          "day": ""
+          "day": "maandag",
+          "week": "24"
         },
         {
           "date": "2027-06-09",
           "dateLabel": "9/6/2027",
-          "time": "24",
-          "day": ""
+          "day": "woensdag",
+          "week": "24"
         },
         {
           "date": "2027-06-14",
           "dateLabel": "14/6/2027",
-          "time": "25",
-          "day": ""
+          "day": "maandag",
+          "week": "25"
         },
         {
           "date": "2027-06-16",
           "dateLabel": "16/6/2027",
-          "time": "25",
-          "day": ""
+          "day": "woensdag",
+          "week": "25"
         }
       ]
     }

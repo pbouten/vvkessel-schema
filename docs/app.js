@@ -50,13 +50,13 @@ function renderNextMatch(seasons) {
   upcoming.sort((a, b) => a.date - b.date);
   if (!upcoming.length) return "";
 
-  const { match, season, date } = upcoming[0];
+  const { match, date } = upcoming[0];
   const home = isHome(match);
   return `
   <section>
     <article class="card next-match">
       <div class="card-body">
-        <h2>Volgende wedstrijd <span class="tag" style="font-size:.6em;vertical-align:middle">${esc(season.label)}</span></h2>
+        <h2>Volgende wedstrijd</h2>
         <div class="fixture">
           <div class="teams">
             <span>${esc(match.home)}</span>
@@ -85,6 +85,7 @@ function renderNextMatch(seasons) {
 }
 
 function renderSeasonTabs(seasons, activeIdx) {
+  if (seasons.length < 2) return "";
   return `<div class="tabs" role="tablist">${seasons.map((s, i) =>
     `<button role="tab" data-season="${i}" aria-pressed="${i === activeIdx}">${esc(s.label)} · ${esc(s.team)}</button>`
   ).join("")}</div>`;
@@ -121,8 +122,7 @@ function renderTrainings(trainings) {
       <p style="margin:12px 0 4px;font-weight:600">Komende trainingen</p>
       <div class="card training-list"><ol>${upcoming.map(s => `
         <li><span class="day">${esc(formatDate(s.date, s.dateLabel))}</span>
-            <span class="info">${esc(s.day || "Training")}</span>
-            <span class="time">${esc(s.time)}</span></li>`).join("")}
+            <span class="info">${esc(s.day || "Training")}</span></li>`).join("")}
       </ol></div>` : "";
 
     const allHtml = `
@@ -130,8 +130,7 @@ function renderTrainings(trainings) {
         <summary>Volledig trainingsschema ${esc(t.label)} (${t.sessions.length})</summary>
         <div class="card training-list"><ol>${t.sessions.map(s => `
           <li><span class="day">${esc(formatDate(s.date, s.dateLabel))}</span>
-              <span class="info">${esc(s.day || "")}</span>
-              <span class="time">${esc(s.time)}</span></li>`).join("")}
+              <span class="info">${esc(s.day || "")}</span></li>`).join("")}
         </ol></div>
       </details>`;
     return upcomingHtml + allHtml;
