@@ -3,11 +3,6 @@ name: Deploy schema naar GitHub Pages
 on:
   push:
     branches: [main]
-    paths:
-      - "**.ods"
-      - "scripts/ods_to_json.py"
-      - "docs/**"
-      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
