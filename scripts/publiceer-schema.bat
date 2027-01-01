@@ -4,7 +4,7 @@ rem Gebruik: dubbelklik op dit bestand nadat je het ODS-bestand hebt bijgewerkt.
 rem Het ODS-bestand zelf wordt NOOIT gepusht (bevat persoonsgegevens).
 cd /d %~dp0..
 
-python scripts/ods_to_json.py
+python scripts/ods_to_json.py --with-availability
 if errorlevel 1 (
     echo.
     echo Conversie mislukt. Controleer de foutmelding hierboven.

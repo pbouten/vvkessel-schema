@@ -4,7 +4,7 @@
 set -e
 cd "$(dirname "$0")/.."
 
-python scripts/ods_to_json.py
+python scripts/ods_to_json.py --with-availability
 
 git add docs/data/schema.json
 if git diff --cached --quiet; then

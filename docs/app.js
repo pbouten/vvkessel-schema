@@ -37,6 +37,41 @@ function teamLine(match) {
   return `${home} <span style="color:var(--muted)">vs</span> ${away}`;
 }
 
+/* Groepeer de beschikbaarheidsstatussen per taak.
+   Statussen uit het ODS: R=rijden, W=shirts wassen, x=reserve,
+   GK=keeper, 👑=pupil van de week. Combinaties zoals "R + W" worden gesplitst. */
+function groupAvailability(avail) {
+  const groups = { rijden: [], wassen: [], reserve: [], pupil: [], keeper: [], overig: [] };
+  for (const [name, raw] of Object.entries(avail || {})) {
+    const status = String(raw).trim();
+    const codes = status.toUpperCase().split(/[\s+]+/).filter(Boolean);
+    let known = false;
+    for (const code of codes) {
+      if (code === "R") { groups.rijden.push(name); known = true; }
+      else if (code === "W") { groups.wassen.push(name); known = true; }
+      else if (code === "X") { groups.reserve.push(name); known = true; }
+      else if (code === "GK") { groups.keeper.push(name); known = true; }
+      else if (code.includes("👑")) { groups.pupil.push(name); known = true; }
+    }
+    if (!known) groups.overig.push(`${name} (${status})`);
+  }
+  return groups;
+}
+
+function renderDuties(avail) {
+  const g = groupAvailability(avail);
+  const chips = [
+    ["rijden", "Rijden", g.rijden],
+    ["wassen", "Shirts wassen", g.wassen],
+    ["reserve", "Reserve", g.reserve],
+    ["pupil", "Pupil van de week", g.pupil],
+    ["keeper", "Keeper", g.keeper],
+    ["overig", "Overig", g.overig],
+  ].filter(([, , names]) => names.length);
+  return chips.map(([cls, label, names]) =>
+    `<span class="chip chip-${cls}">${label}: ${esc(names.join(", "))}</span>`).join("");
+}
+
 function renderNextMatch(seasons) {
   const now = new Date();
   now.setHours(0, 0, 0, 0);
@@ -74,6 +109,7 @@ function renderNextMatch(seasons) {
             <span class="time">${esc(match.startTime)}</span>
           </div>
         </div>
+        ${match.availability ? `<div class="duties">${renderDuties(match.availability)}</div>` : ""}
         <div class="where">
           <span><b>${home ? "Thuiswedstrijd" : "Uitwedstrijd"}</b></span>
           <span>•</span>
@@ -103,6 +139,7 @@ function renderMatches(season) {
       <span class="teams">${teamLine(m)}</span>
       <span class="time">${m.gatherTime ? `verzamelen ${esc(m.gatherTime)} · ` : ""}${esc(m.startTime)}</span>
       ${m.result ? `<span class="result">${esc(m.result)}</span>` : ""}
+      ${m.availability ? `<div class="duties">${renderDuties(m.availability)}</div>` : ""}
     </li>`;
   }).join("");
   return `<div class="card fixture-list"><ol>${items}</ol></div>`;
@@ -122,7 +159,8 @@ function renderTrainings(trainings) {
       <p style="margin:12px 0 4px;font-weight:600">Komende trainingen</p>
       <div class="card training-list"><ol>${upcoming.map(s => `
         <li><span class="day">${esc(formatDate(s.date, s.dateLabel))}</span>
-            <span class="info">${esc(s.day || "Training")}</span></li>`).join("")}
+            <span class="info">${esc(s.day || "Training")}</span>
+            ${s.absentCoaches ? `<span class="chip chip-reserve">Afwezig: ${esc(s.absentCoaches.join(", "))}</span>` : ""}</li>`).join("")}
       </ol></div>` : "";
 
     const allHtml = `
@@ -130,7 +168,8 @@ function renderTrainings(trainings) {
         <summary>Volledig trainingsschema ${esc(t.label)} (${t.sessions.length})</summary>
         <div class="card training-list"><ol>${t.sessions.map(s => `
           <li><span class="day">${esc(formatDate(s.date, s.dateLabel))}</span>
-              <span class="info">${esc(s.day || "")}</span></li>`).join("")}
+              <span class="info">${esc(s.day || "")}</span>
+              ${s.absentCoaches ? `<span class="chip chip-reserve">Afwezig: ${esc(s.absentCoaches.join(", "))}</span>` : ""}</li>`).join("")}
         </ol></div>
       </details>`;
     return upcomingHtml + allHtml;
@@ -191,6 +230,12 @@ async function load() {
       renderNextMatch(data.seasons) +
       `<section>
         <h2 class="sec-h">Wedstrijdschema</h2>
+        <p class="legend">Taken en beschikbaarheid per wedstrijd:
+          <span class="chip chip-rijden">Rijden</span>
+          <span class="chip chip-wassen">Shirts wassen</span>
+          <span class="chip chip-reserve">Reserve</span>
+          <span class="chip chip-pupil">Pupil van de week</span>
+        </p>
         ${renderSeasonTabs(data.seasons, activeSeason)}
         <div id="season-view"></div>
       </section>` +

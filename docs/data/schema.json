@@ -1,12 +1,24 @@
 {
-  "generatedAt": "2027-01-01T15:36:56",
+  "generatedAt": "2027-01-01T15:40:43",
   "sourceFile": "VVK JO-8_9 2025-2027 Schema.ods",
   "team": "VV Kessel O9-1JM",
   "seasons": [
     {
       "label": "2026-2027",
       "team": "VV Kessel O9-1JM",
-      "players": [],
+      "players": [
+        "Jesse",
+        "Roef",
+        "Fe",
+        "Levi",
+        "Saar",
+        "Seth",
+        "Jackie",
+        "Stef",
+        "Lars",
+        "Elijah",
+        "Stacy"
+      ],
       "matches": [
         {
           "date": "2026-08-29",
@@ -16,7 +28,13 @@
           "gatherTime": "10:30",
           "startTime": "11:00",
           "result": "12-1",
-          "playerCount": "8"
+          "playerCount": "8",
+          "availability": {
+            "Roef": "x",
+            "Jackie": "x",
+            "Elijah": "W",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-09-05",
@@ -25,7 +43,16 @@
           "away": "VV Kessel O9-1JM",
           "gatherTime": "8:00",
           "startTime": "9:00",
-          "playerCount": "8"
+          "playerCount": "8",
+          "availability": {
+            "Jesse": "R",
+            "Roef": "x",
+            "Fe": "R",
+            "Levi": "x",
+            "Seth": "R",
+            "Lars": "W",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-09-12",
@@ -34,7 +61,12 @@
           "away": "Helden O9-1",
           "gatherTime": "10:30",
           "startTime": "11:00",
-          "playerCount": "9"
+          "playerCount": "9",
+          "availability": {
+            "Jesse": "x",
+            "Stef": "W",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-09-19",
@@ -44,7 +76,14 @@
           "gatherTime": "7:45",
           "startTime": "8:45",
           "result": "5-6",
-          "playerCount": "9"
+          "playerCount": "9",
+          "availability": {
+            "Roef": "R",
+            "Fe": "x",
+            "Levi": "R",
+            "Jackie": "R + W",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-09-26",
@@ -54,7 +93,13 @@
           "gatherTime": "11:30",
           "startTime": "12:00",
           "result": "2-10",
-          "playerCount": "9"
+          "playerCount": "9",
+          "availability": {
+            "Jesse": "👑",
+            "Levi": "x",
+            "Seth": "W",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-10-03",
@@ -64,7 +109,16 @@
           "gatherTime": "8:00",
           "startTime": "9:00",
           "result": "10-6",
-          "playerCount": "8"
+          "playerCount": "8",
+          "availability": {
+            "Jesse": "R",
+            "Fe": "R + 👑",
+            "Levi": "W",
+            "Saar": "x",
+            "Stef": "R",
+            "Lars": "x",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-10-10",
@@ -74,7 +128,13 @@
           "gatherTime": "11:30",
           "startTime": "12:00",
           "result": "3-3",
-          "playerCount": "9"
+          "playerCount": "9",
+          "availability": {
+            "Roef": "👑",
+            "Saar": "W",
+            "Seth": "x",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-10-31",
@@ -83,7 +143,13 @@
           "away": "Haelen O9-1",
           "gatherTime": "10:30",
           "startTime": "11:00",
-          "playerCount": "8"
+          "playerCount": "8",
+          "availability": {
+            "Fe": "W",
+            "Levi": "x",
+            "Jackie": "X",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-11-07",
@@ -92,7 +158,14 @@
           "away": "VV Kessel O9-1JM",
           "gatherTime": "10:15",
           "startTime": "11:00",
-          "playerCount": "9"
+          "playerCount": "9",
+          "availability": {
+            "Roef": "W + R",
+            "Saar": "R",
+            "Stef": "x",
+            "Lars": "👑 + R",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-11-14",
@@ -101,7 +174,12 @@
           "away": "Belfeldia O9-1",
           "gatherTime": "10:30",
           "startTime": "11:00",
-          "playerCount": "9"
+          "playerCount": "9",
+          "availability": {
+            "Saar": "x",
+            "Elijah": "W",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-11-21",
@@ -110,7 +188,12 @@
           "away": "ST Roggel/SVVH O9-1JM",
           "gatherTime": "10:30",
           "startTime": "11:00",
-          "playerCount": "9"
+          "playerCount": "9",
+          "availability": {
+            "Jesse": "W",
+            "Elijah": "x 👑",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-11-28",
@@ -119,7 +202,12 @@
           "away": "DES Swalmen O9-2",
           "gatherTime": "10:30",
           "startTime": "11:00",
-          "playerCount": "9"
+          "playerCount": "9",
+          "availability": {
+            "Jesse": "x",
+            "Stef": "W",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-12-05",
@@ -128,7 +216,14 @@
           "away": "VV Kessel O9-1JM",
           "gatherTime": "8:00",
           "startTime": "9:00",
-          "playerCount": "9"
+          "playerCount": "9",
+          "availability": {
+            "Jesse": "R",
+            "Levi": "R",
+            "Seth": "x",
+            "Jackie": "W",
+            "Stacy": "x"
+          }
         },
         {
           "date": "2026-12-12",
@@ -137,7 +232,13 @@
           "away": "VV Kessel O9-1JM",
           "gatherTime": "8:15",
           "startTime": "9:00",
-          "playerCount": "8"
+          "playerCount": "8",
+          "availability": {
+            "Fe": "x",
+            "Seth": "W",
+            "Lars": "x",
+            "Stacy": "X"
+          }
         },
         {
           "date": "2027-01-03",
@@ -146,7 +247,12 @@
           "away": "Kerstzaalvoetbaltoernooi Heythuysen",
           "gatherTime": "8:00",
           "startTime": "09.00 – 12.00",
-          "playerCount": "11"
+          "playerCount": "11",
+          "availability": {
+            "Roef": "R",
+            "Saar": "W",
+            "Seth": "R"
+          }
         },
         {
           "date": "2027-01-10",
@@ -177,517 +283,891 @@
           "date": "2026-08-24",
           "dateLabel": "24/8/2026",
           "day": "maandag",
-          "week": "35"
+          "week": "35",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2026-08-26",
           "dateLabel": "26/8/2026",
           "day": "woensdag",
-          "week": "35"
+          "week": "35",
+          "absentCoaches": [
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-08-31",
           "dateLabel": "31/8/2026",
           "day": "maandag",
-          "week": "36"
+          "week": "36",
+          "absentCoaches": [
+            "Liv",
+            "Peter"
+          ]
         },
         {
           "date": "2026-09-02",
           "dateLabel": "2/9/2026",
           "day": "woensdag",
-          "week": "36"
+          "week": "36",
+          "absentCoaches": [
+            "Babet",
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-09-07",
           "dateLabel": "7/9/2026",
           "day": "maandag",
-          "week": "37"
+          "week": "37",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2026-09-09",
           "dateLabel": "9/9/2026",
           "day": "woensdag",
-          "week": "37"
+          "week": "37",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-09-14",
           "dateLabel": "14/9/2026",
           "day": "maandag",
-          "week": "38"
+          "week": "38",
+          "absentCoaches": [
+            "Bart",
+            "Liv",
+            "Peter"
+          ]
         },
         {
           "date": "2026-09-16",
           "dateLabel": "16/9/2026",
           "day": "woensdag",
-          "week": "38"
+          "week": "38",
+          "absentCoaches": [
+            "Babet",
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-09-21",
           "dateLabel": "21/9/2026",
           "day": "maandag",
-          "week": "39"
+          "week": "39",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2026-09-23",
           "dateLabel": "23/9/2026",
           "day": "woensdag",
-          "week": "39"
+          "week": "39",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-09-28",
           "dateLabel": "28/9/2026",
           "day": "maandag",
-          "week": "40"
+          "week": "40",
+          "absentCoaches": [
+            "Peter"
+          ]
         },
         {
           "date": "2026-09-30",
           "dateLabel": "30/9/2026",
           "day": "woensdag",
-          "week": "40"
+          "week": "40",
+          "absentCoaches": [
+            "Babet",
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-10-05",
           "dateLabel": "5/10/2026",
           "day": "maandag",
-          "week": "41"
+          "week": "41",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2026-10-07",
           "dateLabel": "7/10/2026",
           "day": "woensdag",
-          "week": "41"
+          "week": "41",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-10-12",
           "dateLabel": "12/10/2026",
           "day": "maandag",
-          "week": "42"
+          "week": "42",
+          "absentCoaches": [
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2026-10-14",
           "dateLabel": "14/10/2026",
           "day": "woensdag",
-          "week": "42"
+          "week": "42",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2026-10-19",
           "dateLabel": "19/10/2026",
           "day": "maandag",
-          "week": "43"
+          "week": "43",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Liv"
+          ]
         },
         {
           "date": "2026-10-21",
           "dateLabel": "21/10/2026",
           "day": "woensdag",
-          "week": "43"
+          "week": "43",
+          "absentCoaches": [
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-10-26",
           "dateLabel": "26/10/2026",
           "day": "maandag",
-          "week": "44"
+          "week": "44",
+          "absentCoaches": [
+            "Babet",
+            "Peter"
+          ]
         },
         {
           "date": "2026-10-28",
           "dateLabel": "28/10/2026",
           "day": "woensdag",
-          "week": "44"
+          "week": "44",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2026-11-02",
           "dateLabel": "2/11/2026",
           "day": "maandag",
-          "week": "45"
+          "week": "45",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2026-11-04",
           "dateLabel": "4/11/2026",
           "day": "woensdag",
-          "week": "45"
+          "week": "45",
+          "absentCoaches": [
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-11-09",
           "dateLabel": "9/11/2026",
           "day": "maandag",
-          "week": "46"
+          "week": "46",
+          "absentCoaches": [
+            "Peter"
+          ]
         },
         {
           "date": "2026-11-11",
           "dateLabel": "11/11/2026",
           "day": "woensdag",
-          "week": "46"
+          "week": "46",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2026-11-16",
           "dateLabel": "16/11/2026",
           "day": "maandag",
-          "week": "47"
+          "week": "47",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Liv"
+          ]
         },
         {
           "date": "2026-11-18",
           "dateLabel": "18/11/2026",
           "day": "woensdag",
-          "week": "47"
+          "week": "47",
+          "absentCoaches": [
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-11-23",
           "dateLabel": "23/11/2026",
           "day": "maandag",
-          "week": "48"
+          "week": "48",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2026-11-25",
           "dateLabel": "25/11/2026",
           "day": "woensdag",
-          "week": "48"
+          "week": "48",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2026-11-30",
           "dateLabel": "30/11/2026",
           "day": "maandag",
-          "week": "49"
+          "week": "49",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2026-12-02",
           "dateLabel": "2/12/2026",
           "day": "woensdag",
-          "week": "49"
+          "week": "49",
+          "absentCoaches": [
+            "Babet",
+            "Peter"
+          ]
         },
         {
           "date": "2026-12-07",
           "dateLabel": "7/12/2026",
           "day": "maandag",
-          "week": "50"
+          "week": "50",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2026-12-09",
           "dateLabel": "9/12/2026",
           "day": "woensdag",
-          "week": "50"
+          "week": "50",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-12-14",
           "dateLabel": "14/12/2026",
           "day": "maandag",
-          "week": "51"
+          "week": "51",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Liv"
+          ]
         },
         {
           "date": "2026-12-16",
           "dateLabel": "16/12/2026",
           "day": "woensdag",
-          "week": "51"
+          "week": "51",
+          "absentCoaches": [
+            "Babet",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2026-12-21",
           "dateLabel": "21/12/2026",
           "day": "maandag",
-          "week": "52"
+          "week": "52",
+          "absentCoaches": [
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2026-12-23",
           "dateLabel": "23/12/2026",
           "day": "woensdag",
-          "week": "52"
+          "week": "52",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2026-12-28",
           "dateLabel": "28/12/2026",
           "day": "maandag",
-          "week": "1"
+          "week": "1",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Liv"
+          ]
         },
         {
           "date": "2026-12-30",
           "dateLabel": "30/12/2026",
           "day": "woensdag",
-          "week": "1"
+          "week": "1",
+          "absentCoaches": [
+            "Babet",
+            "Peter"
+          ]
         },
         {
           "date": "2027-01-04",
           "dateLabel": "4/1/2027",
           "day": "maandag",
-          "week": "2"
+          "week": "2",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2027-01-06",
           "dateLabel": "6/1/2027",
           "day": "woensdag",
-          "week": "2"
+          "week": "2",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2027-01-11",
           "dateLabel": "11/1/2027",
           "day": "maandag",
-          "week": "3"
+          "week": "3",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2027-01-13",
           "dateLabel": "13/1/2027",
           "day": "woensdag",
-          "week": "3"
+          "week": "3",
+          "absentCoaches": [
+            "Babet",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-01-18",
           "dateLabel": "18/1/2027",
           "day": "maandag",
-          "week": "4"
+          "week": "4",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2027-01-20",
           "dateLabel": "20/1/2027",
           "day": "woensdag",
-          "week": "4"
+          "week": "4",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2027-01-25",
           "dateLabel": "25/1/2027",
           "day": "maandag",
-          "week": "5"
+          "week": "5",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2027-01-27",
           "dateLabel": "27/1/2027",
           "day": "woensdag",
-          "week": "5"
+          "week": "5",
+          "absentCoaches": [
+            "Liv",
+            "Peter"
+          ]
         },
         {
           "date": "2027-02-01",
           "dateLabel": "1/2/2027",
           "day": "maandag",
-          "week": "6"
+          "week": "6",
+          "absentCoaches": [
+            "Bart",
+            "Liv",
+            "Peter"
+          ]
         },
         {
           "date": "2027-02-03",
           "dateLabel": "3/2/2027",
           "day": "woensdag",
-          "week": "6"
+          "week": "6",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-02-08",
           "dateLabel": "8/2/2027",
           "day": "maandag",
-          "week": "7"
+          "week": "7",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2027-02-10",
           "dateLabel": "10/2/2027",
           "day": "woensdag",
-          "week": "7"
+          "week": "7",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-02-15",
           "dateLabel": "15/2/2027",
           "day": "maandag",
-          "week": "8"
+          "week": "8",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2027-02-17",
           "dateLabel": "17/2/2027",
           "day": "woensdag",
-          "week": "8"
+          "week": "8",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-02-22",
           "dateLabel": "22/2/2027",
           "day": "maandag",
-          "week": "9"
+          "week": "9",
+          "absentCoaches": [
+            "Babet",
+            "Bart",
+            "Peter"
+          ]
         },
         {
           "date": "2027-02-24",
           "dateLabel": "24/2/2027",
           "day": "woensdag",
-          "week": "9"
+          "week": "9",
+          "absentCoaches": [
+            "Liv",
+            "Peter"
+          ]
         },
         {
           "date": "2027-03-01",
           "dateLabel": "1/3/2027",
           "day": "maandag",
-          "week": "10"
+          "week": "10",
+          "absentCoaches": [
+            "Bart",
+            "Liv",
+            "Peter"
+          ]
         },
         {
           "date": "2027-03-03",
           "dateLabel": "3/3/2027",
           "day": "woensdag",
-          "week": "10"
+          "week": "10",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-03-08",
           "dateLabel": "8/3/2027",
           "day": "maandag",
-          "week": "11"
+          "week": "11",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2027-03-10",
           "dateLabel": "10/3/2027",
           "day": "woensdag",
-          "week": "11"
+          "week": "11",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-03-15",
           "dateLabel": "15/3/2027",
           "day": "maandag",
-          "week": "12"
+          "week": "12",
+          "absentCoaches": [
+            "Peter"
+          ]
         },
         {
           "date": "2027-03-17",
           "dateLabel": "17/3/2027",
           "day": "woensdag",
-          "week": "12"
+          "week": "12",
+          "absentCoaches": [
+            "Babet",
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-03-22",
           "dateLabel": "22/3/2027",
           "day": "maandag",
-          "week": "13"
+          "week": "13",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2027-03-24",
           "dateLabel": "24/3/2027",
           "day": "woensdag",
-          "week": "13"
+          "week": "13",
+          "absentCoaches": [
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-03-29",
           "dateLabel": "29/3/2027",
           "day": "maandag",
-          "week": "14"
+          "week": "14",
+          "absentCoaches": [
+            "Liv",
+            "Peter"
+          ]
         },
         {
           "date": "2027-03-31",
           "dateLabel": "31/3/2027",
           "day": "woensdag",
-          "week": "14"
+          "week": "14",
+          "absentCoaches": [
+            "Babet",
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-04-05",
           "dateLabel": "5/4/2027",
           "day": "maandag",
-          "week": "15"
+          "week": "15",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2027-04-07",
           "dateLabel": "7/4/2027",
           "day": "woensdag",
-          "week": "15"
+          "week": "15",
+          "absentCoaches": [
+            "Liv",
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-04-12",
           "dateLabel": "12/4/2027",
           "day": "maandag",
-          "week": "16"
+          "week": "16",
+          "absentCoaches": [
+            "Bart",
+            "Liv"
+          ]
         },
         {
           "date": "2027-04-14",
           "dateLabel": "14/4/2027",
           "day": "woensdag",
-          "week": "16"
+          "week": "16",
+          "absentCoaches": [
+            "Babet",
+            "Peter"
+          ]
         },
         {
           "date": "2027-04-19",
           "dateLabel": "19/4/2027",
           "day": "maandag",
-          "week": "17"
+          "week": "17",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2027-04-21",
           "dateLabel": "21/4/2027",
           "day": "woensdag",
-          "week": "17"
+          "week": "17",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2027-04-26",
           "dateLabel": "26/4/2027",
           "day": "maandag",
-          "week": "18"
+          "week": "18",
+          "absentCoaches": [
+            "Peter"
+          ]
         },
         {
           "date": "2027-04-28",
           "dateLabel": "28/4/2027",
           "day": "woensdag",
-          "week": "18"
+          "week": "18",
+          "absentCoaches": [
+            "Babet",
+            "Peter"
+          ]
         },
         {
           "date": "2027-05-03",
           "dateLabel": "3/5/2027",
           "day": "maandag",
-          "week": "19"
+          "week": "19",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2027-05-05",
           "dateLabel": "5/5/2027",
           "day": "woensdag",
-          "week": "19"
+          "week": "19",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2027-05-10",
           "dateLabel": "10/5/2027",
           "day": "maandag",
-          "week": "20"
+          "week": "20",
+          "absentCoaches": [
+            "Bart"
+          ]
         },
         {
           "date": "2027-05-12",
           "dateLabel": "12/5/2027",
           "day": "woensdag",
-          "week": "20"
+          "week": "20",
+          "absentCoaches": [
+            "Liv"
+          ]
         },
         {
           "date": "2027-05-17",
           "dateLabel": "17/5/2027",
           "day": "maandag",
-          "week": "21"
+          "week": "21",
+          "absentCoaches": [
+            "Bart",
+            "Liv"
+          ]
         },
         {
           "date": "2027-05-19",
           "dateLabel": "19/5/2027",
           "day": "woensdag",
-          "week": "21"
+          "week": "21",
+          "absentCoaches": [
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-05-24",
           "dateLabel": "24/5/2027",
           "day": "maandag",
-          "week": "22"
+          "week": "22",
+          "absentCoaches": [
+            "Babet",
+            "Peter"
+          ]
         },
         {
           "date": "2027-05-26",
           "dateLabel": "26/5/2027",
           "day": "woensdag",
-          "week": "22"
+          "week": "22",
+          "absentCoaches": [
+            "Liv",
+            "Rick"
+          ]
         },
         {
           "date": "2027-05-31",
           "dateLabel": "31/5/2027",
           "day": "maandag",
-          "week": "23"
+          "week": "23",
+          "absentCoaches": [
+            "Babet",
+            "Bart"
+          ]
         },
         {
           "date": "2027-06-02",
           "dateLabel": "2/6/2027",
           "day": "woensdag",
-          "week": "23"
+          "week": "23",
+          "absentCoaches": [
+            "Peter",
+            "Rick"
+          ]
         },
         {
           "date": "2027-06-07",
           "dateLabel": "7/6/2027",
           "day": "maandag",
-          "week": "24"
+          "week": "24",
+          "absentCoaches": [
+            "Peter"
+          ]
         },
         {
           "date": "2027-06-09",
           "dateLabel": "9/6/2027",
           "day": "woensdag",
-          "week": "24"
+          "week": "24",
+          "absentCoaches": [
+            "Liv"
+          ]
         },
         {
           "date": "2027-06-14",
           "dateLabel": "14/6/2027",
           "day": "maandag",
-          "week": "25"
+          "week": "25",
+          "absentCoaches": [
+            "Bart",
+            "Liv"
+          ]
         },
         {
           "date": "2027-06-16",
           "dateLabel": "16/6/2027",
           "day": "woensdag",
-          "week": "25"
+          "week": "25",
+          "absentCoaches": [
+            "Peter",
+            "Rick"
+          ]
         }
       ]
     }

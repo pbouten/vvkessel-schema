@@ -97,6 +97,18 @@ def parse_match_date(raw, season_start_year):
     return None
 
 
+def check_first_names_only(names):
+    """Waak ervoor dat er geen volledige namen in de publieke data komen.
+
+    De publieke site mag alleen voornamen tonen. Vermoedens van volledige
+    namen (bijv. 'Jesse Allard' of 'Yleizja Huijnen (GK)') blokkeren de export.
+    """
+    full = [n for n in names if re.match(r"^[A-Z][A-Za-zà-ÿ]+\s+[A-Z(]", n)]
+    if full:
+        sys.exit("Export geblokkeerd: mogelijke volledige namen gevonden "
+                 f"(alleen voornamen zijn toegestaan): {', '.join(sorted(set(full)))}")
+
+
 def parse_match_table(table, season, with_availability=False):
     """Parse het wedstrijdenblad naar een lijst van wedstrijden."""
     rows = table.findall("table:table-row", NS)
@@ -105,6 +117,8 @@ def parse_match_table(table, season, with_availability=False):
     # 6=uitslag, 7=aantal spelers. Speler kolommen: 8 t/m 18.
     player_cols = {c: v for c, v in header.items()
                    if 8 <= c <= 18 and v and not v.isdigit()}
+    if with_availability:
+        check_first_names_only(player_cols.values())
 
     matches = []
     for row in rows[7:]:
@@ -147,6 +161,8 @@ def parse_training_table(table, season, with_availability=False):
         return []
     header = cells_dict(rows[0])
     coach_cols = {c: v for c, v in header.items() if c >= 3 and v}
+    if with_availability:
+        check_first_names_only(coach_cols.values())
 
     trainings = []
     for row in rows[1:]:
