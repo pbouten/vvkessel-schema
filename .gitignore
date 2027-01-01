@@ -15,3 +15,6 @@ Thumbs.db
 
 # Lokale backup van het oorspronkelijke ODS-bestand
 backup/
+
+# ODS-bronbestanden bevatten persoonsgegevens: nooit pushen
+*.ods
