@@ -94,6 +94,7 @@ section:last-child { margin-bottom: 0; }
 .tournament-list .place { font-size: 13px; color: var(--muted); }
 details { margin-top: 12px; }
 details summary { cursor: pointer; font-weight: 600; color: var(--pitch); padding: 8px 0; }
+details .card { margin-top: 6px; }
 
 /* Taken en beschikbaarheid (chips) */
 .duties { flex-basis: 100%; margin-top: 6px; }

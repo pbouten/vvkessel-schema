@@ -127,22 +127,39 @@ function renderSeasonTabs(seasons, activeIdx) {
   ).join("")}</div>`;
 }
 
-function renderMatches(season) {
-  const now = new Date();
-  now.setHours(0, 0, 0, 0);
-  if (!season.matches.length) return `<p class="empty">Geen wedstrijden bekend.</p>`;
-  const items = season.matches.map(m => {
-    const d = parseDate(m.date);
-    const past = d && d < now;
-    return `<li class="${past ? "past" : ""}">
+function renderMatchItem(m, now) {
+  const d = parseDate(m.date);
+  const past = d && d < now;
+  return `<li class="${past ? "past" : ""}">
       <span class="date">${esc(formatDate(m.date, m.dateLabel))}</span>
       <span class="teams">${teamLine(m)}</span>
       <span class="time">${m.gatherTime ? `verzamelen ${esc(m.gatherTime)} · ` : ""}${esc(m.startTime)}</span>
       ${m.result ? `<span class="result">${esc(m.result)}</span>` : ""}
       ${m.availability ? `<div class="duties">${renderDuties(m.availability)}</div>` : ""}
     </li>`;
-  }).join("");
-  return `<div class="card fixture-list"><ol>${items}</ol></div>`;
+}
+
+function renderMatches(season) {
+  const now = new Date();
+  now.setHours(0, 0, 0, 0);
+  if (!season.matches.length) return `<p class="empty">Geen wedstrijden bekend.</p>`;
+  const upcoming = [], past = [];
+  for (const m of season.matches) {
+    const d = parseDate(m.date);
+    (d && d < now ? past : upcoming).push(m);
+  }
+  const card = list => `<div class="card fixture-list"><ol>${list.map(m => renderMatchItem(m, now)).join("")}</ol></div>`;
+  let html = upcoming.length ? card(upcoming) : "";
+  if (past.length) {
+    html += `<details class="past-block"><summary>Afgelopen wedstrijden (${past.length})</summary>${card(past)}</details>`;
+  }
+  return html;
+}
+
+function renderSessionItem(s) {
+  return `<li><span class="day">${esc(formatDate(s.date, s.dateLabel))}</span>
+      <span class="info">${esc(s.day || "Training")}</span>
+      ${s.absentCoaches ? `<span class="chip chip-reserve">Afwezig: ${esc(s.absentCoaches.join(", "))}</span>` : ""}</li>`;
 }
 
 function renderTrainings(trainings) {
@@ -151,28 +168,25 @@ function renderTrainings(trainings) {
   now.setHours(0, 0, 0, 0);
 
   const blocks = trainings.map(t => {
-    const upcoming = t.sessions.filter(s => {
+    const upcoming = [], past = [];
+    for (const s of t.sessions) {
       const d = parseDate(s.date);
-      return d && d >= now;
-    }).slice(0, 6);
-    const upcomingHtml = upcoming.length ? `
-      <p style="margin:12px 0 4px;font-weight:600">Komende trainingen</p>
-      <div class="card training-list"><ol>${upcoming.map(s => `
-        <li><span class="day">${esc(formatDate(s.date, s.dateLabel))}</span>
-            <span class="info">${esc(s.day || "Training")}</span>
-            ${s.absentCoaches ? `<span class="chip chip-reserve">Afwezig: ${esc(s.absentCoaches.join(", "))}</span>` : ""}</li>`).join("")}
-      </ol></div>` : "";
-
-    const allHtml = `
-      <details>
-        <summary>Volledig trainingsschema ${esc(t.label)} (${t.sessions.length})</summary>
-        <div class="card training-list"><ol>${t.sessions.map(s => `
-          <li><span class="day">${esc(formatDate(s.date, s.dateLabel))}</span>
-              <span class="info">${esc(s.day || "")}</span>
-              ${s.absentCoaches ? `<span class="chip chip-reserve">Afwezig: ${esc(s.absentCoaches.join(", "))}</span>` : ""}</li>`).join("")}
-        </ol></div>
-      </details>`;
-    return upcomingHtml + allHtml;
+      (d && d < now ? past : upcoming).push(s);
+    }
+    const card = list => `<div class="card training-list"><ol>${list.map(renderSessionItem).join("")}</ol></div>`;
+    let html = "";
+    const visible = upcoming.slice(0, 6);
+    const rest = upcoming.slice(6);
+    if (visible.length) {
+      html += `<p style="margin:12px 0 4px;font-weight:600">Komende trainingen</p>${card(visible)}`;
+    }
+    if (rest.length) {
+      html += `<details><summary>Overige komende trainingen (${rest.length})</summary>${card(rest)}</details>`;
+    }
+    if (past.length) {
+      html += `<details><summary>Afgelopen trainingen (${past.length})</summary>${card(past)}</details>`;
+    }
+    return html;
   }).join("");
 
   return `<section><h2 class="sec-h">Trainingen</h2>${blocks}</section>`;
