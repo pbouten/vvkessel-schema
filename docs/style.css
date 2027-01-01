@@ -1,0 +1,102 @@
+/* VV Kessel O9-1JM - publieke schema site
+   Clubkleuren: rood #d40d12, zwart #141111. Gebaseerd op o9-1jm.html */
+:root {
+  --bg: #f7f4f4;
+  --surface: #ffffff;
+  --fg: #141111;
+  --muted: #6a5f5f;
+  --line: #e6dcdc;
+  --pitch: #d40d12;
+  --pitch-ink: #ffffff;
+  --next: #fff3f3;
+  --next-line: #d40d12;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #110e0e; --surface: #1b1616; --fg: #f3eeee; --muted: #b3a5a5; --line: #352a2a;
+    --pitch: #e3262b; --pitch-ink: #ffffff; --next: #2a1415; --next-line: #ff4a4f; color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.5; margin: 0; }
+.band { background: var(--pitch); color: var(--pitch-ink); border-bottom: 6px solid #141111;
+  background-image: repeating-linear-gradient(90deg, transparent 0 56px, rgba(255,255,255,.06) 56px 112px); }
+.wrap { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header .wrap { padding-block: 28px 24px; display: flex; gap: 20px; align-items: center; }
+.head-text { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.crest { flex: none; width: 104px; height: 104px; border-radius: 50%; background: #ffffff; display: grid; place-items: center;
+  box-shadow: 0 0 0 4px rgba(255,255,255,.35); }
+.crest img { width: 78px; height: auto; display: block; }
+@media (max-width: 520px) {
+  header .wrap { gap: 14px; padding-block: 18px 16px; align-items: flex-start; }
+  .crest { width: 60px; height: 60px; box-shadow: 0 0 0 3px rgba(255,255,255,.35); }
+  .crest img { width: 44px; }
+  h1 { font-size: 26px; overflow-wrap: anywhere; }
+}
+.eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; opacity: .85; margin: 0; }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(34px, 8vw, 52px); line-height: 1; margin: 0; text-wrap: balance; }
+.sub { margin: 4px 0 0; opacity: .85; font-size: 18px; line-height: 1.4; }
+
+main { padding-block: 32px; }
+section { margin-bottom: 32px; }
+section:last-child { margin-bottom: 0; }
+.sec-h { font-family: var(--display); font-weight: 800; font-size: 20px; margin: 0 0 16px; display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.sec-h .tag { font-size: .65em; font-weight: 400; padding: 2px 8px; border-radius: 999px; background: var(--pitch); color: var(--pitch-ink); }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.card-body { padding: 16px 18px; }
+
+/* Volgende wedstrijd */
+.next-match { background: var(--next); border-color: var(--next-line); }
+.next-match .card-body { padding: 20px 24px; }
+.next-match h2 { font-family: var(--display); font-size: 24px; font-weight: 800; margin: 0 0 12px; }
+.next-match .fixture { display: flex; gap: 12px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.next-match .teams { font-family: var(--display); font-size: 28px; font-weight: 800; text-align: center; flex: 1; min-width: 200px; }
+.next-match .teams span { display: block; line-height: 1.2; }
+.next-match .teams .vs { font-size: 18px; font-weight: 400; color: var(--muted); margin: 4px 0; }
+.next-match .date-info { text-align: center; min-width: 140px; }
+.next-match .date-info .day { font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.next-match .date-info .date { font-family: var(--display); font-size: 36px; font-weight: 800; line-height: 1; }
+.next-match .date-info .month { font-family: var(--display); font-size: 20px; font-weight: 600; text-transform: uppercase; }
+.next-match .time-info { display: flex; flex-direction: column; gap: 4px; align-items: flex-end; min-width: 120px; }
+.next-match .time-info .label { font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.next-match .time-info .time { font-family: var(--display); font-size: 24px; font-weight: 800; }
+.next-match .where { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--next-line); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; font-size: 14px; color: var(--muted); }
+.next-match .where b { color: var(--fg); font-weight: 600; }
+
+/* Wedstrijdlijst */
+.fixture-list ol { list-style: none; margin: 0; padding: 0; }
+.fixture-list li { display: flex; gap: 12px; align-items: center; padding: 14px 18px; border-top: 1px solid var(--line); flex-wrap: wrap; }
+.fixture-list li:first-child { border-top: 0; }
+.fixture-list li.past { opacity: .75; }
+.fixture-list .date { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; line-height: 1.2; min-width: 90px; }
+.fixture-list .teams { flex: 1; min-width: 180px; font-size: 15px; line-height: 1.3; }
+.fixture-list .teams .us { font-weight: 700; }
+.fixture-list .time { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
+.fixture-list .result { font-family: var(--display); font-weight: 800; font-size: 20px; font-variant-numeric: tabular-nums; }
+.fixture-list .empty { padding: 14px 18px; color: var(--muted); margin: 0; }
+
+/* Seizoentabs */
+.tabs { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; }
+.tabs button { font: 700 14px/1 var(--body); padding: 8px 16px; border-radius: 999px; cursor: pointer;
+  background: var(--surface); color: var(--fg); border: 1px solid var(--line); }
+.tabs button[aria-pressed="true"] { background: var(--pitch); color: var(--pitch-ink); border-color: var(--pitch); }
+
+/* Trainingen & toernooien */
+.training-list ol, .tournament-list ol { list-style: none; margin: 0; padding: 0; }
+.training-list li, .tournament-list li { display: flex; gap: 12px; align-items: baseline; padding: 12px 18px; border-top: 1px solid var(--line); flex-wrap: wrap; }
+.training-list li:first-child, .tournament-list li:first-child { border-top: 0; }
+.training-list .day, .tournament-list .day { font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); min-width: 90px; }
+.training-list .time { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.training-list .info, .tournament-list .info { flex: 1; min-width: 180px; font-size: 15px; line-height: 1.3; }
+.tournament-list .place { font-size: 13px; color: var(--muted); }
+details { margin-top: 12px; }
+details summary { cursor: pointer; font-weight: 600; color: var(--pitch); padding: 8px 0; }
+
+/* Footer */
+footer { padding-block: 32px; text-align: center; color: var(--muted); font-size: 14px; }
+footer a { color: var(--pitch); }
+.loading { padding: 24px; text-align: center; color: var(--muted); }
+.error { padding: 24px; text-align: center; color: var(--pitch); }

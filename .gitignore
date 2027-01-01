@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Database en uploads (lokaal beheer)
+backend/vvkessel.db
+backend/instance/
+backend/static/uploads/*
+
+# Besturingssysteem
+Thumbs.db
+.DS_Store
