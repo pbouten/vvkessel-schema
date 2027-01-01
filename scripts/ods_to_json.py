@@ -238,6 +238,10 @@ def main():
     matches, players = parse_match_table(
         find_table(tables, SHEET_MATCHES), season, args.with_availability)
 
+    # Sorteer op datum zodat nieuwe regels onderaan het blad geen probleem zijn.
+    # Datums zonder ISO-formaat komen achteraan te staan.
+    matches.sort(key=lambda m: (not re.match(r"^\d{4}-\d{2}-\d{2}$", m["date"]), m["date"]))
+
     data = {
         "generatedAt": datetime.now().isoformat(timespec="seconds"),
         "sourceFile": ods_path.name,

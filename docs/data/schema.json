@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:40:43",
+  "generatedAt": "2027-01-01T16:14:55",
   "sourceFile": "VVK JO-8_9 2025-2027 Schema.ods",
   "team": "VV Kessel O9-1JM",
   "seasons": [
@@ -271,6 +271,102 @@
           "gatherTime": "9:45",
           "startTime": "10:00",
           "playerCount": "11"
+        },
+        {
+          "date": "2027-01-23",
+          "dateLabel": "23 January",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-01-30",
+          "dateLabel": "30 January",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-02-20",
+          "dateLabel": "20 February",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-02-27",
+          "dateLabel": "27 February",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-03-06",
+          "dateLabel": "6 March",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-03-13",
+          "dateLabel": "13 March",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-03-20",
+          "dateLabel": "20 March",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-04-03",
+          "dateLabel": "3 April",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-04-10",
+          "dateLabel": "10 April",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-04-17",
+          "dateLabel": "17 April",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-05-22",
+          "dateLabel": "22 May",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
+        },
+        {
+          "date": "2027-05-29",
+          "dateLabel": "29 May",
+          "home": "NTB",
+          "away": "NTB",
+          "gatherTime": "NTB",
+          "startTime": "NTB"
         }
       ]
     }
